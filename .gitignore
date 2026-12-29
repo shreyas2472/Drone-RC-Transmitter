@@ -1,0 +1,18 @@
+# Gradle & Android Studio
+.gradle/
+.idea/
+local.properties
+app/build/
+build/
+*.iml
+captures/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / Temp
+.DS_Store
+Thumbs.db
+*.log
